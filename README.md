@@ -74,5 +74,5 @@ docker compose down
 | Consulta de la base y el usuario | [pgAdmin](evidencias/pgadmin.png) |
 | Notebook ejecutado | [JupyterLab](evidencias/jupyter.png) |
 | Seis servicios activos | [Docker Compose](evidencias/servicios.png) |
-
+| Persistencia de PostgreSQL tras recrear los contenedores | [Captura](evidencias/persistencia.png) |
 ![Monitor de recursos con tres gráficas](evidencias/monitor.png)
