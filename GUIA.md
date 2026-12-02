@@ -123,18 +123,3 @@ Ejecuta `docker compose down` seguido de `docker compose up -d`. Confirma que el
 - Si una descarga agota el tiempo de espera, reintenta por separado con `docker compose pull db`, `docker compose pull pgadmin` o `docker compose pull jupyter`. Retoma la construcción tras completar la descarga.
 - Si un puerto está ocupado, cambia el puerto local en Compose y actualiza las URL afectadas en `web/index.html` y la documentación. Si aparece un error de autenticación PostgreSQL tras editar `.env`, usa la contraseña con la que se inicializó el volumen o actualízala en PostgreSQL.
 
-## 7. Publicar en GitHub
-
-Crea un repositorio vacío. Desde la raíz del proyecto, inicializa Git, confirma que `.env` quede ignorado y crea el commit. Reemplaza la URL del ejemplo si el repositorio se llama distinto.
-
-```bash
-git init -b main
-git check-ignore .env
-git add .
-git status --short
-git commit -m "Entrega laboratorio de contenedores"
-git remote add origin git@github.com:mariavalentinaospina-crypto/entorno-contenedores.git
-git push -u origin main
-```
-
-En GitHub, verifica que el README muestre sus imágenes y documente la instalación. Para la entrega académica, incluye el enlace del repositorio y carga la guía donde la solicite el docente.
